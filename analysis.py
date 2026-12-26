@@ -1,5 +1,5 @@
 import pandas as pd
-df = pd.read_csv(r"C:\Users\Bhanvi\Desktop\Ayushi projects\student-marks-analyzer\student_performance.csv")
+df = pd.read_csv("student_performance.csv")
 print(df)
 print("First 5 rows:")
 print(df.head())
